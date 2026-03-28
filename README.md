@@ -1,0 +1,2 @@
+# -url-https-github.com-owner-project-issues-email-project-hostname.com-
+{   "url": "https://github.com/owner/project/issues",   "email": "project@hostname.com" }
